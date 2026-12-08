@@ -28,16 +28,20 @@ console.log(countWords("Home, sweet, home!"));
 
 console.log(countWords("Home, sweet, home!", true));
 // => { home: 2, sweet: 1 }
+
+console.log(countWords("X-Men and men", true, ["-"]));
+// => { 'x-men': 1, and: 1, men: 1 }
 ```
 
 ## :memo: Documentation
 
-### `countWords(input, caseInsensitive)`
+### `countWords(input, caseInsensitive, additionalWordCharacters)`
 Count how many times a word appears in the input string.
 
 #### Params
 - **String** `input`: The input string.
 - **Boolean** `caseInsensitive`: If `true`, the output will be case insensitive.
+- **Array** `additionalWordCharacters`: Additional characters which are accepted as part of a word (e.g. `["-"]` to count `X-Men` as one word). Default: `[]`.
 
 #### Return
 - **Object** An object containing the keys as words and the values as counts (how many times they appear in the input string).

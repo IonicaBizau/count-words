@@ -5,3 +5,6 @@ console.log(countWords("Home, sweet, home!"));
 
 console.log(countWords("Home, sweet, home!", true));
 // => { home: 2, sweet: 1 }
+
+console.log(countWords("X-Men and men", true, ["-"]));
+// => { 'x-men': 1, and: 1, men: 1 }
