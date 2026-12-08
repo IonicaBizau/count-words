@@ -35,7 +35,8 @@ console.log(countWords("X-Men and men", true, ["-"]));
 
 ## :memo: Documentation
 
-### `countWords(input, caseInsensitive, additionalWordCharacters)`
+### `countWords(input, caseInsensitive, additionalWordCharacters)` <sup><small><kbd>function</kbd></small></sup>
+
 Count how many times a word appears in the input string.
 
 #### Params

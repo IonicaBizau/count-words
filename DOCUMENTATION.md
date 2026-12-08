@@ -2,7 +2,8 @@
 
 You can see below the API reference of this module.
 
-### `countWords(input, caseInsensitive, additionalWordCharacters)`
+### `countWords(input, caseInsensitive, additionalWordCharacters)` <sup><small><kbd>function</kbd></small></sup>
+
 Count how many times a word appears in the input string.
 
 #### Params
